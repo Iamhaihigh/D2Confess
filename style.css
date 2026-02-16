@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+body {
+    background-color: pink;
+}
+
+.header{
+    background-color: pink;
+    overflow: hidden;
+
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 40px;
+}
+
+header p{
+    font-weight: bold;
+    font-style: oblique;
+    font-size: 30px;
+    color: white;
+}
+
+header ul{
+    display: flex;
+    list-style: none;
+    gap: 80px;
+}
+
+a:link{
+    color: white;
+}
+a:visited{
+    color: darkred;
+}
+a:hover{
+    color: rgb(249, 14, 124);
+}
+a:active{
+    color: skyblue;
+}
+
+.header1{
+    font-size: 60px;
+    font-family:'Times New Roman', Times, serif;
+    font-weight: bold;
+    padding: 50px 30px 5px 30px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.text1{
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    max-width: 600px;
+    margin: 0;
+    padding-left: 30px;
+}
+
+.img1 {     
+    float: right;
+    border-radius: 50%;     
+    width: 200px;          
+    height: 200px;         
+    object-fit: cover; 
+    margin: 0px 80px 20px 60px;
+}
+
+.text{ 
+    text-align: center;
+}
+.text p{
+    display: inline-block;
+    background-color: white;
+    width: 400px;
+    height: 400px;
+    border-radius: 50px;
+    font-size: 20px;
+    padding: 70px 20px 200px 20px;
+    font-size: 45px;
+    color:pink;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.direct, .indirect{
+    margin: 50px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 20px;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.confessheader{
+    font-size: 30px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 10px;
+    text-align: center;
+}
+.confesstext{
+    font-family: 'Times New Roman', Times, serif;
+    padding: 10px;
+    text-align: center;
+
+}
+.img2{
+    display: block;
+    margin-left:auto;
+    margin-right: auto;
+}
+.btn{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.img3 {   
+    border-radius: 50%;
+    width: 290px;
+    height: 290px;
+    margin: 30px;
+
+}
+   
+
+footer{
+    background-color: white;
+    text-align: center;
+    padding: 5px;
+}
+
+
